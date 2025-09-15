@@ -1,17 +1,11 @@
-import { Flex, Text } from "@radix-ui/themes";
-
 const App = () => {
   return (
-    <Flex justify={"center"} align={"center"} className="h-dvh">
+    <div className="h-dvh flex justify-center items-center">
       <div className="flex">
-        <Text className="text-6xl" color="indigo">
-          你好
-        </Text>
-        <Text className="text-6xl" color="cyan">
-          世界
-        </Text>
+        <div className="text-6xl text-pink-300">你好</div>
+        <div className="text-6xl text-blue-300">世界</div>
       </div>
-    </Flex>
+    </div>
   );
 };
 
